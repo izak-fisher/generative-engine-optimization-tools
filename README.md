@@ -42,6 +42,7 @@ These can help you ride the AI wave to success rather than drown in it.
 - **[Evertune](https://evertune.ai)** – “AI Brand Index” plus benchmarking of which publishers mould LLM output; actionable distribution briefs.
 - **[Exanimo.ai](https://exanimo.ai)** – White-label GEO platform for agencies; multi-client dashboards, SOC-2, margin reporting.
 - **[FalconRank.ai](https://falconrank.ai)** – Instant rankings for Google AI Overviews, ChatGPT, Gemini & more; rolls everything into a single “AI Visibility Score”.
+- **[Fenn.sh](https://fenn.sh)** – Runs your buyer prompts across ChatGPT, Claude, Gemini, Perplexity & Grok on a schedule, logs mentions, competitors and cited URLs per answer, then drafts page, FAQ and schema fixes for the gaps; plans from $29/mo.
 - **[Firecrawl](https://www.firecrawl.dev/)** – Web data API for AI use cases and GEO monitoring workflows.
 - **[FixAEO](https://fixaeo.com/)** – AI-search visibility platform tracking brand mentions, ranks, and citations across nine engines, with free scans and a developer API.
 - **[Gauge](https://www.withgauge.com/)** – AI visibility platform and analytics for Generative Engine Optimization.
