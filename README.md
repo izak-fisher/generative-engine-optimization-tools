@@ -101,6 +101,7 @@ These can help you ride the AI wave to success rather than drown in it.
 - **[Scalenut](https://www.scalenut.com/)** – AI SEO and content suite with generative search optimization features.
 - **[Scrunch AI — Insights Platform](https://scrunchai.com/platform/insights/)** – Explains how AI interprets each page, then gives step-by-step fixes to lift rankings; SOC-2 enterprise option.
 - **[Search Visibility](https://search-visibility.ai)** – Tracks brand mentions across ChatGPT, Gemini, Claude, and more AI models.
+- **[Search Visibility (open-source CLI)](https://github.com/shaul1991/search-visibility)** – Audits AI crawler access and compares mentions and citations across saved answers.
 - **[Searchify](https://searchify.ai)** – AI Visibility tracking and optimization platform built for SMBs. Pricing starts at $149/mo with optional full-service "done for you" add-ons.
 - **[Seeno](https://seeno.ai)** – Vertical AI-visibility platform for real estate, hotels, law firms and B2B SaaS. Tracks ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews, query-based pricing from $149/mo, free audit.
 - **[Seerly (AIRO)](https://seerly.app/)** – AI search optimization platform.
