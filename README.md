@@ -41,6 +41,7 @@ These can help you ride the AI wave to success rather than drown in it.
 - **[Elmo](https://www.elmohq.com/)** – Open-source AI visibility platform that tracks brand mentions and citations across ChatGPT, Google, and all other AI models.
 - **[Evertune](https://evertune.ai)** – “AI Brand Index” plus benchmarking of which publishers mould LLM output; actionable distribution briefs.
 - **[Exanimo.ai](https://exanimo.ai)** – White-label GEO platform for agencies; multi-client dashboards, SOC-2, margin reporting.
+- **[EXOGN AI Visibility Checker](https://exogn.com/ai-visibility-checker/)** – Free checker that runs 33 checks (crawler access, firewall, content and business identity) to show whether Google, ChatGPT, Claude, Gemini and Perplexity can read and cite a site; no sign-up, shareable report link.
 - **[FalconRank.ai](https://falconrank.ai)** – Instant rankings for Google AI Overviews, ChatGPT, Gemini & more; rolls everything into a single “AI Visibility Score”.
 - **[Firecrawl](https://www.firecrawl.dev/)** – Web data API for AI use cases and GEO monitoring workflows.
 - **[FixAEO](https://fixaeo.com/)** – AI-search visibility platform tracking brand mentions, ranks, and citations across nine engines, with free scans and a developer API.
