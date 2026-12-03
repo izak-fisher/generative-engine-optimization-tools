@@ -102,6 +102,7 @@ These can help you ride the AI wave to success rather than drown in it.
 - **[Scrunch AI — Insights Platform](https://scrunchai.com/platform/insights/)** – Explains how AI interprets each page, then gives step-by-step fixes to lift rankings; SOC-2 enterprise option.
 - **[Search Visibility](https://search-visibility.ai)** – Tracks brand mentions across ChatGPT, Gemini, Claude, and more AI models.
 - **[Searchify](https://searchify.ai)** – AI Visibility tracking and optimization platform built for SMBs. Pricing starts at $149/mo with optional full-service "done for you" add-ons.
+- **[SearchVitals](https://searchvitals.com)** – SEO and AI visibility audit platform with free AI crawler access checker, noindex checker, llms.txt generator, and AI raw HTML viewer.
 - **[Seeno](https://seeno.ai)** – Vertical AI-visibility platform for real estate, hotels, law firms and B2B SaaS. Tracks ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews, query-based pricing from $149/mo, free audit.
 - **[Seerly (AIRO)](https://seerly.app/)** – AI search optimization platform.
 - **[SenseGap](https://sensegap.com)** – Measures the crawler side of AI visibility: logs every visit from GPTBot, ClaudeBot, PerplexityBot, ChatGPT-User and other AI bots, verifies each one against its published IP ranges, and shows which pages AI reads and how many visitors AI sends. Plans from $9 / mo; open-source bot list.
