@@ -122,6 +122,7 @@ These can help you ride the AI wave to success rather than drown in it.
 - **[VIBEAU SIGNAL](https://signal.vibeau.ai)** – AI brand visibility & perception audit for independent founders; runs a brand through ChatGPT, Claude, Gemini, Grok & Perplexity and reports the Recognition Gap between live-search and trained AI, with fixes ranked first. Free Snapshot, $99 Insight report.
 - **[Visalytica](https://www.visalytica.com)** – AI visibility and optimization tool for monitoring brand presence in ChatGPT, Claude, Gemini & Perplexity.
 - **[What AI Knows About You](https://waikay.io)** – Audits the facts, sentiment and hallucinations AI engines present about your brand; alerts for reputation risks.
+- **[Wren GEO](https://wrengeo.com)** – ChatGPT-focused GEO workflow for small businesses and SaaS: finds narrow buyer questions ChatGPT searches the web for, scores cited sources, drafts one ready-to-publish page per scheduled check ($29/mo Starter, $49/mo Pro), and includes a free AI crawler checker and `llms.txt` generator.
 - **[Writesonic](https://writesonic.com/)** – AI search visibility tracking and optimization platform.
 - **[xfunnel.ai](https://xfunnel.ai)** – Maps the conversion journey *inside* LLM answers: see citations, missing FAQs and optimisation ideas to nudge users to your site.
 - **[Xinyuanjing GEO Audit](https://shikaijieskj.github.io/xinyuanjing-geo-audit/)** – Privacy-safe client-side GEO audit explainer and evidence-first manual audit service with a fictional sample, public scope, and fixed CNY pricing.
