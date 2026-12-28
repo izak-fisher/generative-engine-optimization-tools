@@ -57,6 +57,7 @@ These can help you ride the AI wave to success rather than drown in it.
 - **[GrowthOS](https://growth-os.co/)** – Growth OS is the world’s first autonomous growth platform that turns AI search insights into measurable, repeatable revenue. We are developing a new data-driven operating model to drive growth.
 - **[Gumshoe AI](https://www.linkedin.com/company/gumshoe-ai)** – Visibility plus “outrank playbook”: surfaces the exact citations competitors own, then suggests takeover tactics.
 - **[Heeb.ai](https://heeb.ai)** – LLM Mentions API offering structured SEO intelligence, sentiment detection, citation insights, and visibility scoring.
+- **[Honegrade](https://honegrade.smallscalestudios.workers.dev)** – Free browser tools to check llms.txt, JSON-LD, robots.txt rules for AI crawlers, and page meta tags used in citation previews.
 - **[Howseen](https://howseen.ai)** – Tracks brand visibility across ChatGPT, Perplexity, Gemini and Google AI Overviews; benchmarks competitors, traces the cited sources, and auto-publishes GEO content to your CMS. White-label reports for agencies.
 - **[Is My Brand in AI](https://ismybrandinai.com)** – Free, no-signup GEO utilities: an AI-bot/robots checker (GPTBot, ClaudeBot, PerplexityBot, Google-Extended) and an llms.txt generator, plus honest, sourced GEO guides. (Brand-visibility checker in early access.)
 - **[Keyword Grid](https://www.keywordgrid.com/?ref=taaft&utm_source=taaft&utm_medium=referral#features)** – AI-powered SEO optimization and semantic analyzer.
